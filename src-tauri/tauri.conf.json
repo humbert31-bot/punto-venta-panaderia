@@ -1,0 +1,50 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Panaderia PDV",
+  "version": "0.1.0",
+  "identifier": "com.panaderiapdv.app",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Panadería Punto de Venta",
+        "width": 1024,
+        "height": 768,
+        "resizable": false,
+        "fullscreen": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "plugins": {
+    "updater": {
+  "active": true,
+  "endpoints": [
+    "https://raw.githubusercontent.com/humbert31-bot/punto-venta-panaderia/main/update.json"
+  ],
+  "dialog": true,
+  "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDE3RTA1OTk2M0Q3Q0ExMTgKUldRWW9YdzlsbG5nRnpCMnd6T0huTkxoZnhRWXVyWDBla0tzdVZyMkZ0WnhURFRXU203UFVPWFgK"
+}
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "android": {
+      "debugApplicationIdSuffix": ".debug"
+    }
+  }
+}

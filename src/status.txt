@@ -1,0 +1,10 @@
+Estado del Proyecto - Punto de Venta:
+
+Servidor Ubuntu con CouchDB listo.
+
+Proyecto React/Vite creado en Windows.
+
+Tailwind v4 configurado y funcionando.
+
+Estructura de 3 pantallas (Login, Caja, Ventas) lista en App.jsx.
+Pendiente: Lógica del buscador y base de datos local PouchDB.
